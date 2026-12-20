@@ -230,7 +230,7 @@ dialog .bar2 button:focus-visible{outline:2px solid var(--gold)}
  <h2>Antenna design</h2>
  <div class="two">
   <div class="bigboard"><svg id="layout2" viewBox="-66 -74 132 82" role="img" aria-label="Enlarged to-scale layout of the 1×2 array"></svg></div>
-  <figure><button data-z="img/hfss_model.png" aria-label="Enlarge: HFSS 3D model"><img src="img/hfss_model.png" alt="HFSS 3D model of the 1×2 array on its FR4 board inside the air box" loading="lazy"></button>
+  <figure><button data-z="./hfss_model.png" aria-label="Enlarge: HFSS 3D model"><img src="./hfss_model.png" alt="HFSS 3D model of the 1×2 array on its FR4 board inside the air box" loading="lazy"></button>
    <figcaption><b>HFSS 3D model.</b> FR4 board, two patches, air box with radiation boundary.</figcaption></figure>
  </div>
  <div class="spec">
@@ -259,7 +259,7 @@ dialog .bar2 button:focus-visible{outline:2px solid var(--gold)}
    <li><b>Spacing:</b> 0.7λ₀ gave only +0.08 dB more gain, a −12.3 dB sidelobe and 58 MHz bandwidth, so 0.5λ₀ was kept.</li>
    <li><b>Mesh limit:</b> the student licence (64 000 cells) forced a 25 mm air box. 25 / 31 / 41 mm boxes differed by ≤ 3 MHz and ≤ 0.15 dB.</li>
   </ul>
-  <figure><button data-z="img/shift_fix_s11.png" aria-label="Enlarge: single vs array S11"><img src="img/shift_fix_s11.png" alt="HFSS S11 of the final single patch, the array with unchanged patch dimensions, and the final tuned array" loading="lazy"></button>
+  <figure><button data-z="./shift_fix_s11.png" aria-label="Enlarge: single vs array S11"><img src="./shift_fix_s11.png" alt="HFSS S11 of the final single patch, the array with unchanged patch dimensions, and the final tuned array" loading="lazy"></button>
    <figcaption><b>Array retuning.</b> Single patch (green), array with single-patch dimensions (blue, ≈ 40 MHz low), final array (orange).</figcaption></figure>
  </div>
 </div></section>
@@ -270,23 +270,23 @@ dialog .bar2 button:focus-visible{outline:2px solid var(--gold)}
   <li>Driven modal, 50 Ω lumped port · adaptive mesh at 2.45 GHz, ΔS ≤ 0.02 · sweep 2–3 GHz, 1 MHz step · radiation boundary.</li>
  </ul>
  <div class="gal">
-  <figure><button data-z="img/array_s11.png" aria-label="Enlarge: array S11"><img src="img/array_s11.png" alt="HFSS plot of array S11 in dB from 2 to 3 GHz with a minimum of −26.4 dB at 2.454 GHz" loading="lazy"></button>
+  <figure><button data-z="./array_s11.png" aria-label="Enlarge: array S11"><img src="./array_s11.png" alt="HFSS plot of array S11 in dB from 2 to 3 GHz with a minimum of −26.4 dB at 2.454 GHz" loading="lazy"></button>
    <figcaption><b>S11.</b> −24.6 dB at 2.45 GHz; below −10 dB from 2.413 to 2.494 GHz.</figcaption></figure>
-  <figure><button data-z="img/array_smith.png" aria-label="Enlarge: Smith chart"><img src="img/array_smith.png" alt="HFSS Smith chart of the array input impedance" loading="lazy"></button>
+  <figure><button data-z="./array_smith.png" aria-label="Enlarge: Smith chart"><img src="./array_smith.png" alt="HFSS Smith chart of the array input impedance" loading="lazy"></button>
    <figcaption><b>Input impedance.</b> 45.1 − j2.7 Ω at 2.45 GHz.</figcaption></figure>
  </div>
  <div class="gal w3">
-  <figure><button data-z="img/array_E.png" aria-label="Enlarge: E-plane pattern"><img src="img/array_E.png" alt="HFSS polar plot of array realized gain in the E-plane" loading="lazy"></button>
+  <figure><button data-z="./array_E.png" aria-label="Enlarge: E-plane pattern"><img src="./array_E.png" alt="HFSS polar plot of array realized gain in the E-plane" loading="lazy"></button>
    <figcaption><b>E-plane.</b> HPBW 88.3°.</figcaption></figure>
-  <figure><button data-z="img/array_H.png" aria-label="Enlarge: H-plane pattern"><img src="img/array_H.png" alt="HFSS polar plot of array realized gain in the H-plane along the array axis" loading="lazy"></button>
+  <figure><button data-z="./array_H.png" aria-label="Enlarge: H-plane pattern"><img src="./array_H.png" alt="HFSS polar plot of array realized gain in the H-plane along the array axis" loading="lazy"></button>
    <figcaption><b>H-plane.</b> HPBW 47.9°, sidelobe −14.4 dB.</figcaption></figure>
-  <figure><button data-z="img/array_3d.png" aria-label="Enlarge: 3D realized gain"><img src="img/array_3d.png" alt="HFSS 3D realized gain pattern of the array, peak 5.97 dBi" loading="lazy"></button>
+  <figure><button data-z="./array_3d.png" aria-label="Enlarge: 3D realized gain"><img src="./array_3d.png" alt="HFSS 3D realized gain pattern of the array, peak 5.97 dBi" loading="lazy"></button>
    <figcaption><b>3D realized gain.</b> Peak 5.97 dBi, broadside.</figcaption></figure>
  </div>
  <div class="gal">
-  <figure><button data-z="img/jsurf_vec.png" aria-label="Enlarge: surface current"><img src="img/jsurf_vec.png" alt="HFSS vector plot of surface current on the two patches" loading="lazy"></button>
+  <figure><button data-z="./jsurf_vec.png" aria-label="Enlarge: surface current"><img src="./jsurf_vec.png" alt="HFSS vector plot of surface current on the two patches" loading="lazy"></button>
    <figcaption><b>Surface current.</b> Same direction on both patches: in-phase excitation.</figcaption></figure>
-  <figure><button data-z="img/efield.png" aria-label="Enlarge: electric field"><img src="img/efield.png" alt="HFSS plot of electric field magnitude over the array" loading="lazy"></button>
+  <figure><button data-z="./efield.png" aria-label="Enlarge: electric field"><img src="./efield.png" alt="HFSS plot of electric field magnitude over the array" loading="lazy"></button>
    <figcaption><b>Electric field.</b> Maxima at the radiating edges (TM₀₁₀ mode).</figcaption></figure>
  </div>
  <p class="hint">Tap any figure to open it full size. All figures are ANSYS HFSS exports.</p>
