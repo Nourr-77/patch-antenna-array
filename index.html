@@ -226,22 +226,53 @@ dialog .bar2 button:focus-visible{outline:2px solid var(--gold)}
  </table></div>
 </div></section>
 
-<section id="antenna" class="alt"><div class="wrap">
- <h2>Antenna design</h2>
- <div class="two">
-  <div class="bigboard"><svg id="layout2" viewBox="-66 -74 132 82" role="img" aria-label="Enlarged to-scale layout of the 1×2 array"></svg></div>
-  <figure><button data-z="./hfss_model.png" aria-label="Enlarge: HFSS 3D model"><img src="./hfss_model.png" alt="HFSS 3D model of the 1×2 array on its FR4 board inside the air box" loading="lazy"></button>
-   <figcaption><b>HFSS 3D model.</b> FR4 board, two patches, air box with radiation boundary.</figcaption></figure>
- </div>
- <div class="spec">
-  <div><b>37.23 × 28.14 mm</b><span>Patch W × L (each)</span></div>
-  <div><b>7.0 / 0.5 mm</b><span>Inset depth / notch gap</span></div>
-  <div><b>61.18 mm (0.5λ₀)</b><span>Centre-to-centre spacing</span></div>
-  <div><b>50 Ω, 3.06 mm</b><span>Trunk line</span></div>
-  <div><b>2 × 100 Ω, 0.71 mm</b><span>Feed arms</span></div>
-  <div><b>122.41 × 67.14 mm</b><span>Board and ground plane</span></div>
- </div>
-</div></section>
+<section id="antenna" class="alt">
+  <div class="wrap">
+    <h2>Antenna design</h2>
+
+    <div class="two">
+      <div class="bigboard">
+        <svg id="layout2"
+             viewBox="-66 -74 132 82"
+             role="img"
+             aria-label="Enlarged to-scale layout of the 1×2 array">
+        </svg>
+      </div>
+
+      <div class="two" style="gap:16px">
+
+        <!-- HFSS simulation image -->
+        <figure>
+          <button data-z="./hfss_model.png"
+                  aria-label="Enlarge: HFSS 3D model">
+            <img src="./hfss_model.png"
+                 alt="HFSS 3D model of the 1×2 array"
+                 loading="lazy">
+          </button>
+          <figcaption>
+            <b>HFSS simulation.</b>
+            Designed antenna model.
+          </figcaption>
+        </figure>
+
+        <!-- Fabricated antenna image -->
+        <figure>
+          <button data-z="./fabricated_array.jpg"
+                  aria-label="Enlarge: Fabricated antenna array">
+            <img src="./fabricated_array.jpg"
+                 alt="Photograph of the fabricated 1×2 patch antenna array"
+                 loading="lazy">
+          </button>
+          <figcaption>
+            <b>Fabricated array.</b>
+            Physical implementation of the antenna.
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+
+    <!-- Keep everything below this point from your original section -->
 
 <section id="method"><div class="wrap">
  <h2>Design methodology</h2>
